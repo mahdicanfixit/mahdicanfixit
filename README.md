@@ -2,8 +2,6 @@
 
 # 👋 Hi, I'm Mahdi
 
-aspiring **Electrical & Computer Engineering (ECE)** ⚡ undergraduate exploring how low level hardware, networks, and software work together.
-
 ## 🚀 Featured Labs & Projects
 
 | Project | Focus | Summary |
